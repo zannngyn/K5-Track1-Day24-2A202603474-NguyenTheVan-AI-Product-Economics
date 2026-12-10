@@ -110,11 +110,11 @@ Giờ tính từ lúc bắt đầu buổi; theo tài liệu CS9 là 09:00–13:0
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Sản phẩm AI: <!-- Điền: một câu, sản phẩm làm gì, cho ai, "1 việc" là gì -->
-- Nguồn số liệu: <!-- Điền: "Dự án của nhóm" hoặc "Đề bài 1 · SổSạch" / "Đề bài 2 · ChấmNhanh" / "Đề bài 3 · ShopViết" -->
+- Họ và tên: Nguyễn Thế Văn
+- Mã học viên: 2A202603474
+- Lớp: Track 1
+- Sản phẩm AI: ShopViết — trợ lý AI viết mô tả sản phẩm theo giọng văn gian hàng và soạn câu trả lời đánh giá cho người bán nhỏ trên sàn TMĐT; "1 việc" là 1 mô tả sản phẩm hoặc 1 câu trả lời đánh giá của khách mua.
+- Nguồn số liệu: Đề bài 3 · ShopViết
 
 | Phần | Ở đâu |
 |---|---|
